@@ -24,14 +24,14 @@ Le projet Kubernetes a été lancé par Google en 2014. Kubernetes s'appuie sur 
 
 ![Older method](http://suwede.com/kubernetes/old.jpg)
 
+Lourd, non portable, repose sur le gestionnaire de paquets du système d'exploitation
+
 
 **La nouvelle méthode : déployer des conteneurs**
 
 ![New method](http://suwede.com/kubernetes/new.jpg)
 
-
-
-Lourd, non portable, repose sur le gestionnaire de paquets du système d'exploitation	Petit et rapide, utilise la virtualisation au niveau du système d'exploitation
+Petit et rapide, utilise la virtualisation au niveau du système d'exploitation
 
 L'ancienne méthode de déployer des applications était d'installer les applications sur un hôte à l'aide du gestionnaire de paquetages du système d'exploitation. Cela avait pour inconvénient d'enchevêtrer les exécutables, la configuration, les bibliothèques et les cycles de vie des applications entre eux et avec le système d'exploitation hôte. On pourrait construire des images de machines virtuelles immuables afin d'obtenir des déploiements et des déploiements prévisibles, mais les machines virtuelles sont lourdes et non portables.
 
